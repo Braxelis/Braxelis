@@ -1,6 +1,6 @@
 <!-- Bannière animée -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:7c3aed,100:06b6d4&height=200&section=header&text=Bryan%20Toukam&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Product%20Owner%20%C2%B7%20Formation%20technique&descAlignY=60&animation=fadeIn" alt="Bannière Bryan Toukam" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:7c3aed,100:06b6d4&height=200&section=header&text=Bryan%20TOUKAM&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Product%20Owner%20%C2%B7%20Formation%20technique&descAlignY=60&animation=fadeIn" alt="Bannière Bryan TOUKAM" />
 </p>
 
 <!-- Texte tapé à la machine -->
