@@ -72,7 +72,7 @@ Je suis **Product Owner** avec une **formation de développeur**. Je fais le pon
   <img src="https://streak-stats.demolab.com?user=Braxelis&theme=tokyonight&hide_border=true" alt="Série de contributions" />
 </p>
 
-## 🐍 Le serpent qui mange mes contributions
+## 🐍 Attention au serpent ! 
 
 <p align="center">
   <picture>
