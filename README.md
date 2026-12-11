@@ -6,7 +6,7 @@
 <!-- Texte tapé à la machine -->
 <p align="center">
   <a href="https://braxelis.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&lines=Product+Owner+avec+un+bagage+technique;Du+besoin+m%C3%A9tier+au+produit+en+production;Mast%C3%A8re+CTO+%26+Tech+Lead+%40+HETIC;Agile+%C2%B7+Scrum+%C2%B7+Jira+%C2%B7+Laravel+%C2%B7+Angular" alt="Texte animé" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&lines=Product+Owner+Junior+%40+Viessmann+Climate+Solutions;Product+Owner+avec+un+bagage+technique;Du+besoin+m%C3%A9tier+au+produit+en+production;Mast%C3%A8re+CTO+%26+Tech+Lead+%40+HETIC;Agile+%C2%B7+Scrum+%C2%B7+Jira+%C2%B7+Laravel+%C2%B7+Angular" alt="Texte animé" />
   </a>
 </p>
 
@@ -24,11 +24,11 @@
 
 Je suis **Product Owner** avec une **formation de développeur**. Je fais le pont entre le métier et les équipes techniques : je cadre le besoin, j'écris les User Stories, je priorise le backlog, et je sais parler API, bases de données et architecture avec les devs.
 
+- 💼 **Product Owner Junior chez Viessmann Climate Solutions**
 - 🎓 **Mastère CTO & Tech Lead** à HETIC (Montreuil), après un **Bachelor Développement Logiciel et Web**
 - 🚀 Chez **Camair-Co**, j'ai piloté un annuaire collaboratif interne, toujours utilisé chaque jour par **plus de 600 collaborateurs**
 - ⚙️ Chez **Macrotech**, j'ai automatisé la configuration d'une trentaine de postes et serveurs (Bash/Python), en gagnant plusieurs heures par machine
 - 🌍 Français natif · Anglais C1 (TOEIC 960/990) · Espagnol A2
-- 📫 Ouvert aux opportunités d'**alternance Product Owner**
 - ⚡ Hors écran : basket, foot, musique… et pâtisserie 🍰
 
 ## 🧭 Côté produit
