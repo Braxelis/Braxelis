@@ -67,7 +67,6 @@ Je suis **Product Owner** avec une **formation de développeur**. Je fais le pon
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Braxelis&theme=tokyonight" alt="Langages par dépôt" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Braxelis&theme=tokyonight" alt="Langages par commit" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Braxelis&theme=tokyonight" alt="Stats GitHub" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Braxelis&theme=tokyonight&hide_border=true" alt="Série de contributions" />
