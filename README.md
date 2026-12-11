@@ -24,7 +24,7 @@
 
 Je suis **Product Owner** avec une **formation de développeur**. Je fais le pont entre le métier et les équipes techniques : je cadre le besoin, j'écris les User Stories, je priorise le backlog, et je sais parler API, bases de données et architecture avec les devs.
 
-- 💼 **Product Owner Junior chez Viessmann Climate Solutions**
+- 💼 **Product Owner Junior chez Viessmann Climate Solutions** : backlog et User Stories des pompes à chaleur, veille marché, coordination R&D, qualité, marketing et SAV
 - 🎓 **Mastère CTO & Tech Lead** à HETIC (Montreuil), après un **Bachelor Développement Logiciel et Web**
 - 🚀 Chez **Camair-Co**, j'ai piloté un annuaire collaboratif interne, toujours utilisé chaque jour par **plus de 600 collaborateurs**
 - ⚙️ Chez **Macrotech**, j'ai automatisé la configuration d'une trentaine de postes et serveurs (Bash/Python), en gagnant plusieurs heures par machine
