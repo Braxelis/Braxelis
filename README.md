@@ -6,7 +6,7 @@
 <!-- Texte tapé à la machine -->
 <p align="center">
   <a href="https://braxelis.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&lines=Product+Owner+Junior+%40+Viessmann+Climate+Solutions;Product+Owner+avec+un+bagage+technique;Du+besoin+m%C3%A9tier+au+produit+en+production;Mast%C3%A8re+CTO+%26+Tech+Lead+%40+HETIC;Agile+%C2%B7+Scrum+%C2%B7+Jira+%C2%B7+Laravel+%C2%B7+Angular" alt="Texte animé" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&lines=Product+Owner+Junior+%40+Viessmann+Climate+Solutions;Je+viens+du+d%C3%A9veloppement+web;Mast%C3%A8re+CTO+%26+Tech+Lead+%40+HETIC;Agile+%C2%B7+Scrum+%C2%B7+Jira+%C2%B7+Laravel+%C2%B7+Angular" alt="Texte animé" />
   </a>
 </p>
 
@@ -22,14 +22,14 @@
 
 ## 👨‍💻 À propos
 
-Je suis **Product Owner** avec une **formation de développeur**. Je fais le pont entre le métier et les équipes techniques : je cadre le besoin, j'écris les User Stories, je priorise le backlog, et je sais parler API, bases de données et architecture avec les devs.
+Je suis Product Owner et j'ai une formation de développeur. Je recueille les besoins du métier, j'écris les User Stories et je priorise le backlog. Avec les devs, je peux parler API, base de données ou architecture sans qu'on ait besoin d'un traducteur.
 
-- 💼 **Product Owner Junior chez Viessmann Climate Solutions** : backlog et User Stories des pompes à chaleur, veille marché, coordination R&D, qualité, marketing et SAV
-- 🎓 **Mastère CTO & Tech Lead** à HETIC (Montreuil), après un **Bachelor Développement Logiciel et Web**
-- 🚀 Chez **Camair-Co**, j'ai piloté un annuaire collaboratif interne, toujours utilisé chaque jour par **plus de 600 collaborateurs**
-- ⚙️ Chez **Macrotech**, j'ai automatisé la configuration d'une trentaine de postes et serveurs (Bash/Python), en gagnant plusieurs heures par machine
-- 🌍 Français natif · Anglais C1 (TOEIC 960/990) · Espagnol A2
-- ⚡ Hors écran : basket, foot, musique… et pâtisserie 🍰
+- Aujourd'hui, je suis Product Owner Junior chez Viessmann Climate Solutions, sur les pompes à chaleur. Je tiens le backlog, j'écris les User Stories, je fais la veille marché et je fais le lien avec la R&D, la qualité, le marketing et le SAV.
+- Je suis en Mastère CTO & Tech Lead à HETIC (Montreuil), après un Bachelor Développement logiciel et web.
+- En stage chez Camair-Co, j'ai piloté un annuaire collaboratif interne. Plus de 600 collaborateurs s'en servent encore chaque jour.
+- Chez Macrotech, on a automatisé en Bash et Python la configuration d'une trentaine de postes et serveurs, ce qui fait gagner plusieurs heures par machine.
+- Je parle français (langue maternelle), anglais (C1, TOEIC 960/990) et un peu espagnol (A2).
+- Hors écran : basket, foot, musique… et pâtisserie 🍰
 
 ## 🧭 Côté produit
 
@@ -53,11 +53,11 @@ Je suis **Product Owner** avec une **formation de développeur**. Je fais le pon
 
 | Projet | En bref | Stack |
 |---|---|---|
-| 📇 [annuaire-camairco](https://github.com/Braxelis/annuaire-camairco) | Annuaire collaboratif interne de Camair-Co, utilisé par plus de 600 collaborateurs | PHP · Linux |
-| 🧩 [Projet-Laravel-Angular-G1](https://github.com/Braxelis/Projet-Laravel-Angular-G1) | Application web en équipe, API Laravel et front Angular | Laravel · Angular |
-| 🎓 [studentms](https://github.com/Braxelis/studentms) | Gestion des étudiants | PHP · CSS |
-| 🔐 [tp_devsecops](https://github.com/Braxelis/tp_devsecops) | Travaux pratiques DevSecOps et automatisation | Shell |
-| 📄 [CV](https://github.com/Braxelis/CV) | Mon CV en ligne | HTML |
+| [annuaire-camairco](https://github.com/Braxelis/annuaire-camairco) | Annuaire collaboratif interne de Camair-Co, utilisé par plus de 600 collaborateurs | PHP · Linux |
+| [Projet-Laravel-Angular-G1](https://github.com/Braxelis/Projet-Laravel-Angular-G1) | Suivi du courrier, fait en équipe : API Laravel et front Angular | Laravel · Angular |
+| [studentms](https://github.com/Braxelis/studentms) | Gestion des étudiants et de leurs documents | PHP · CSS |
+| [tp_devsecops](https://github.com/Braxelis/tp_devsecops) | Travaux pratiques DevSecOps et automatisation | Shell |
+| [CV](https://github.com/Braxelis/CV) | Mon CV en ligne | HTML |
 
 ## 📊 Statistiques
 
