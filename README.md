@@ -1,20 +1,20 @@
 <!-- Bannière animée -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:7c3aed,100:06b6d4&height=200&section=header&text=Braxelis&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=D%C3%A9veloppeur%20Full-Stack%20%C2%B7%20DevSecOps&descAlignY=60&animation=fadeIn" alt="Bannière Braxelis" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:7c3aed,100:06b6d4&height=200&section=header&text=Bryan%20Toukam&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Product%20Owner%20%C2%B7%20Formation%20technique&descAlignY=60&animation=fadeIn" alt="Bannière Bryan Toukam" />
 </p>
 
 <!-- Texte tapé à la machine -->
 <p align="center">
-  <a href="https://github.com/Braxelis">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&lines=Bienvenue+sur+mon+GitHub+%F0%9F%91%8B;Laravel+%C2%B7+Angular+%C2%B7+PHP;Passionn%C3%A9+de+DevSecOps+%F0%9F%94%90;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Texte animé" />
+  <a href="https://braxelis.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&lines=Product+Owner+avec+un+bagage+technique;Du+besoin+m%C3%A9tier+au+produit+en+production;Mast%C3%A8re+CTO+%26+Tech+Lead+%40+HETIC;Agile+%C2%B7+Scrum+%C2%B7+Jira+%C2%B7+Laravel+%C2%B7+Angular" alt="Texte animé" />
   </a>
 </p>
 
 <p align="center">
-  <!-- HYPOTHÈSE : remplace par ton vrai lien LinkedIn / portfolio / email -->
-  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://TON-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:TON-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/bryan-toukam-2166322b6/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://braxelis.github.io"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://braxelis.github.io/CV"><img src="https://img.shields.io/badge/CV-06B6D4?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
+  <a href="mailto:braxelispro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Braxelis&color=7c3aed&style=for-the-badge&label=VISITES" alt="Compteur de visites" />
 </p>
 
@@ -22,35 +22,52 @@
 
 ## 👨‍💻 À propos
 
-<!-- HYPOTHÈSE : déduit de tes dépôts publics. Ajuste ton titre, ton école/entreprise et ta ville. -->
-- 🎓 Développeur **full-stack** orienté web : back-end PHP/Laravel, front-end Angular
-- 🔐 Intéressé par la **sécurité** et le **DevSecOps** (CI/CD, scripts Shell, durcissement)
-- 🌱 En ce moment : je construis mon **portfolio 3D** et je publie un projet par semaine
-- 💬 Parle-moi de : Laravel, Angular, automatisation, sécurité applicative
-- ⚡ Fun fact : _à compléter_
+Je suis **Product Owner** avec une **formation de développeur**. Je fais le pont entre le métier et les équipes techniques : je cadre le besoin, j'écris les User Stories, je priorise le backlog, et je sais parler API, bases de données et architecture avec les devs.
 
-## 🛠️ Stack
+- 🎓 **Mastère CTO & Tech Lead** à HETIC (Montreuil), après un **Bachelor Développement Logiciel et Web**
+- 🚀 Chez **Camair-Co**, j'ai piloté un annuaire collaboratif interne, toujours utilisé chaque jour par **plus de 600 collaborateurs**
+- ⚙️ Chez **Macrotech**, j'ai automatisé la configuration d'une trentaine de postes et serveurs (Bash/Python), en gagnant plusieurs heures par machine
+- 🌍 Français natif · Anglais C1 (TOEIC 960/990) · Espagnol A2
+- 📫 Ouvert aux opportunités d'**alternance Product Owner**
+- ⚡ Hors écran : basket, foot, musique… et pâtisserie 🍰
+
+## 🧭 Côté produit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,angular,ts,js,html,css,mysql&perline=8" alt="Langages et frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=bash,linux,docker,git,github,githubactions,vscode,figma&perline=8" alt="Outils" />
+  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-7C3AED?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Agile Scrum" />
+  <img src="https://img.shields.io/badge/Kanban-5B21B6?style=for-the-badge&logo=trello&logoColor=white" alt="Kanban" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence" />
+  <img src="https://img.shields.io/badge/Trello-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
+  <img src="https://img.shields.io/badge/Excel%20%26%20KPIs-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel et KPIs" />
+</p>
+
+## 🛠️ Côté technique
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,angular,ts,html,css,mysql&perline=7" alt="Langages et frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=bash,python,linux,docker,git,github,githubactions&perline=7" alt="Outils" />
 </p>
 
 ## 🚀 Projets à la une
 
-<!-- Les cartes se mettent à jour toutes seules à partir des dépôts -->
-<p align="center">
-  <a href="https://github.com/Braxelis/Projet-Laravel-Angular-G1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Braxelis&repo=Projet-Laravel-Angular-G1&theme=tokyonight&hide_border=true" alt="Projet Laravel Angular" /></a>
-  <a href="https://github.com/Braxelis/tp_devsecops"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Braxelis&repo=tp_devsecops&theme=tokyonight&hide_border=true" alt="TP DevSecOps" /></a>
-  <a href="https://github.com/Braxelis/annuaire-camairco"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Braxelis&repo=annuaire-camairco&theme=tokyonight&hide_border=true" alt="Annuaire Camair-Co" /></a>
-  <a href="https://github.com/Braxelis/studentms"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Braxelis&repo=studentms&theme=tokyonight&hide_border=true" alt="StudentMS" /></a>
-</p>
+| Projet | En bref | Stack |
+|---|---|---|
+| 📇 [annuaire-camairco](https://github.com/Braxelis/annuaire-camairco) | Annuaire collaboratif interne de Camair-Co, utilisé par plus de 600 collaborateurs | PHP · Linux |
+| 🧩 [Projet-Laravel-Angular-G1](https://github.com/Braxelis/Projet-Laravel-Angular-G1) | Application web en équipe, API Laravel et front Angular | Laravel · Angular |
+| 🎓 [studentms](https://github.com/Braxelis/studentms) | Gestion des étudiants | PHP · CSS |
+| 🔐 [tp_devsecops](https://github.com/Braxelis/tp_devsecops) | Travaux pratiques DevSecOps et automatisation | Shell |
+| 📄 [CV](https://github.com/Braxelis/CV) | Mon CV en ligne | HTML |
 
 ## 📊 Statistiques
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Braxelis&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Braxelis&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Braxelis&theme=tokyonight" alt="Résumé du profil" />
+</p>
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Braxelis&theme=tokyonight" alt="Langages par dépôt" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Braxelis&theme=tokyonight" alt="Langages par commit" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Braxelis&theme=tokyonight" alt="Stats GitHub" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Braxelis&theme=tokyonight&hide_border=true" alt="Série de contributions" />
